@@ -1,0 +1,4 @@
+order_id,ordered_on,channel,amount_cents,status,revision
+101,2026-11-01,web,5900,cancelled,2
+104,2026-11-01,app,3100,paid,1
+105,2026-11-02,web,6400,paid,1
